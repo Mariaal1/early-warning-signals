@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.dist-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Outputs (keep empty dirs via .gitkeep if needed)
+outputs/data/*
+outputs/figures/*
+!outputs/data/.gitkeep
+!outputs/figures/.gitkeep
